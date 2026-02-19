@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex7_fluxograma"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 03:45:54 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAzOjQxOjMxICI7MjE4Ng=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAzOjQ1OjU0ICI7MTsyMzAz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <declare name="calculo" type="Integer" array="False" size=""/>
+            <output expression="&quot;QUAL &#201; O SEU NUMERO LETRA A&quot;" newline="True"/>
+            <input variable="a"/>
+            <output expression="&quot;QUAL SEU NUMERO LETRA B&quot;" newline="True"/>
+            <input variable="b"/>
+            <output expression="&quot;QUAL SEU NUMERO LETRA C&quot;" newline="True"/>
+            <input variable="c"/>
+            <assign variable="calculo" expression="(a+b)/c"/>
+            <output expression="&quot;O RESULTADO DO SEU CALCULO &#201; &quot; &amp; calculo &amp; &quot; MAIS ALGUMA CONTA&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex2_fluxograma"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 02:51:24 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAyOjE3OjM1ICI7MjE5Mg=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAyOjUxOjI0ICI7MTsyMjk2"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero" type="Integer" array="False" size=""/>
+            <output expression="&quot;FALE UM NUMERO PARA EU INDICAR SEU SUCESSOR&quot;" newline="True"/>
+            <input variable="numero"/>
+            <output expression="numero+1" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

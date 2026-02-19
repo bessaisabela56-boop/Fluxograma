@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex1_fluxograma"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 02:22:02 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAyOjA3OjAwICI7MjE4Mw=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAyOjIyOjAyICI7MjsyMjkx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nome" type="String" array="False" size=""/>
+            <output expression="&quot;QUAL &#201; O SEU NOME?&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;SEJA MUITO BEM VINDA &quot; &amp; nome &amp; &quot; PRAZER TE CONHECER&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

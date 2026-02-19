@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex6_fluxograma"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-19 03:41:08 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAzOjMwOjE4ICI7MjE4OQ=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAzOjQxOjA4ICI7MTsyMjk4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="time" type="String" array="False" size=""/>
+            <declare name="vitorias" type="Integer" array="False" size=""/>
+            <declare name="empates" type="Integer" array="False" size=""/>
+            <declare name="pontos" type="Integer" array="False" size=""/>
+            <output expression="&quot;QUAL &#201; O SEU TIME DO CORACAO?&quot;" newline="True"/>
+            <input variable="time"/>
+            <output expression="&quot;QUANTAS VITORIAS ELE TEM?&quot;" newline="True"/>
+            <input variable="vitorias"/>
+            <output expression="&quot;QUANTOS EMPATES ELE TEM?&quot;" newline="True"/>
+            <input variable="empates"/>
+            <assign variable="pontos" expression="(vitorias*3)+empates"/>
+            <output expression="&quot;O TIME &quot; &amp;time&amp; &quot; TEM O TOTAL DE &quot; &amp; pontos &amp; &quot; MAIS ALGUMA PERGUNTA&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
