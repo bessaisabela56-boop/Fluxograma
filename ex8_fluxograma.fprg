@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ex8_fluxograma"/>
+        <attribute name="authors" value="DEV"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-02-24 11:02:56 "/>
+        <attribute name="created" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAzOjQ2OjI1ICI7MjE5NA=="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMTk7IjAzOjQ3OjAyICI7MTtERVY7REVWX1NMMDFfMTg7MjAyNi0wMi0xOTsiMDE6NDI6NDYgIjthdWxhMDNfZmx1eG9ncmFtYS5mcHJnOzY3NzU="/>
+        <attribute name="edited" value="REVWO0RFVl9TTDAxXzE4OzIwMjYtMDItMjQ7IjExOjAyOjU2ICI7MjsyMjk0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N1, N2, N3, N4" type="Integer" array="False" size=""/>
+            <declare name="media" type="Real" array="False" size=""/>
+            <output expression="&quot;FALE SUA NOTA 1&quot;" newline="True"/>
+            <input variable="N1"/>
+            <output expression="&quot;FALE SUA NOTA 2&quot;" newline="True"/>
+            <input variable="N2"/>
+            <output expression="&quot;FALE SUA NOTA 3&quot;" newline="True"/>
+            <input variable="N3"/>
+            <output expression="&quot;FALE SUA NOTA 4&quot;" newline="True"/>
+            <input variable="N4"/>
+            <assign variable="media" expression="(N1+N2+N3+N4)/4"/>
+            <output expression="&quot;SUA MEDIA &#201;&quot;" newline="True"/>
+            <output expression="media" newline="True"/>
+            <if expression="media&gt;=7">
+                <then>
+                    <output expression="&quot;PARABENS, VOCE FOI APROVADO&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="media&lt;7 &amp;&amp; media&gt;5">
+                        <then>
+                            <output expression="&quot;VOCE ESTA DE RECUPERACAO&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;REPROVADO&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
